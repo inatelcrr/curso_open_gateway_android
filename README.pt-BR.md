@@ -1,0 +1,73 @@
+# Open Gateway Curso Android (OGW Curso Android)
+
+🇺🇸 [Read in English](README.md)
+
+Aplicativo Android do curso sobre as APIs de rede do **Open Gateway** (CAMARA). Ele autentica o usuário pelo número de telefone com AWS Cognito e o fluxo de authorization code do Open Gateway, valida dados de identidade com KYC Match e executa um fluxo simulado de carona compartilhada.
+
+Pacote: `br.inatel.ogwcursoandroid` · Kotlin · Jetpack Compose · Hilt · Retrofit/OkHttp · AWS Cognito.
+
+## Requisitos
+
+| Item | Versão |
+|---|---|
+| Android Studio | Versão recente com suporte ao AGP 9.2 |
+| JDK | 17 |
+| Android SDK | Plataforma 36 (`minSdk` 26) |
+| Dispositivo | Celular Android 8.0+ físico, com chip de uma operadora compatível e dados móveis ativos |
+| Backend | Acesso ao backend do curso (app client do Cognito e endpoints do API Gateway) |
+
+Emuladores e Wi-Fi não funcionam nos fluxos do Open Gateway, pois eles exigem a rede celular.
+
+## Instalação
+
+1. Clone o repositório e abra no Android Studio.
+
+   ```bash
+   git clone <url-do-repositorio>
+   cd curso_open_gateway_android
+   ```
+
+2. Defina os valores do backend em `app/src/main/java/br/inatel/ogwcursoandroid/utils/AppConfiguration.kt`. Use os valores fornecidos para o seu ambiente e não os versione em repositório público.
+
+   ```kotlin
+   object AppConfiguration {
+       val awsRegion = "<regiao-aws>"
+       val cognitoClientId = "<cognito-app-client-id>"
+       val mobileBaseUrl = "https://<host-da-api-mobile>/<stage>/"
+       val authorizationCodeBaseUrl = "https://<host-da-api-authorization-code>/<stage>/"
+   }
+   ```
+
+3. Confirme que o `local.properties` na raiz do projeto aponta para o seu Android SDK. O Android Studio cria o arquivo automaticamente:
+
+   ```properties
+   sdk.dir=/caminho/para/Android/sdk
+   ```
+
+4. Ative a depuração USB no celular e conecte-o. Desligue o Wi-Fi e mantenha os dados móveis ligados.
+
+5. Compile e instale:
+
+   ```bash
+   ./gradlew installDebug        # build debug no dispositivo conectado
+   ./gradlew assembleRelease     # build release
+   ./gradlew test                # testes unitários
+   ```
+
+   Ou selecione a configuração `app` no Android Studio e clique em Run.
+
+## Estrutura do projeto
+
+```
+app/src/main/java/br/inatel/ogwcursoandroid/
+├── AppInit.kt        Classe Application (Hilt)
+├── MainActivity.kt
+├── services/         Managers (autenticação, KYC, carona, usuário, preferências) e camada de rede
+├── ui/               Telas Compose e ViewModels (home, login, perfil, carona)
+└── utils/            AppConfiguration (configurações do backend)
+```
+
+## Notas de segurança
+
+- Não versione endpoints reais, client IDs, keystores nem o `local.properties`.
+- Os tokens são armazenados criptografados com uma chave mantida no Android Keystore.
