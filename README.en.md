@@ -1,6 +1,6 @@
 # Open Gateway Course Android (OGW Curso Android)
 
-🇧🇷 [Leia em português](README.pt-BR.md)
+🇧🇷 [Leia em português](README.md)
 
 Android course app for the **Open Gateway** (CAMARA) network APIs. It signs users in by phone number through AWS Cognito and the Open Gateway authorization code flow, validates identity data with KYC Match, and runs a simulated ride-sharing flow.
 
