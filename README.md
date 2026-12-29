@@ -1,6 +1,6 @@
 # Open Gateway Curso Android (OGW Curso Android)
 
-🇺🇸 [Read in English](README.md)
+🇺🇸 [Read in English](README.en.md)
 
 Aplicativo Android do curso sobre as APIs de rede do **Open Gateway** (CAMARA). Ele autentica o usuário pelo número de telefone com AWS Cognito e o fluxo de authorization code do Open Gateway, valida dados de identidade com KYC Match e executa um fluxo simulado de carona compartilhada.
 
