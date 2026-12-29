@@ -1,10 +1,16 @@
-# Open Gateway Curso Android (OGW Curso Android)
+# Aplicação para Andrid, desenvolvido durante o curso de capacitação em Open Gateway
 
 🇺🇸 [Read in English](README.en.md)
 
 Aplicativo Android do curso sobre as APIs de rede do **Open Gateway** (CAMARA). Ele autentica o usuário pelo número de telefone com AWS Cognito e o fluxo de authorization code do Open Gateway, valida dados de identidade com KYC Match e executa um fluxo simulado de carona compartilhada.
 
-Pacote: `br.inatel.ogwcursoandroid` · Kotlin · Jetpack Compose · Hilt · Retrofit/OkHttp · AWS Cognito.
+· Desenvolvido pelo xGMobile - Centro de Competência EMBRAPII Inatel em Redes 5G e 6G.
+
+📖 Deseja conhecer mais sobre Open Gateway? Conheça nossos **cursos de capacitação online**:
+- [Capacitação em Open Gateway - Android](https://online.inatel.br/curso/capacitacao-em-open-gateway-android/)
+- [Capacitação em Open Gateway - iOS](https://online.inatel.br/curso/capacitacao-em-open-gateway-ios/)
+
+· Tags: Open Gateway, Kotlin, Jetpack Compose, Hilt, Room + SQLCipher, Retrofit/OkHttp, AWS Cognito
 
 ## Requisitos
 
