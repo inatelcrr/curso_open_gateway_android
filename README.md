@@ -2,13 +2,16 @@
 
 🇺🇸 [Read in English](README.en.md)
 
-Aplicativo Android do curso sobre as APIs de rede do **Open Gateway** (CAMARA). Ele autentica o usuário pelo número de telefone com AWS Cognito e o fluxo de authorization code do Open Gateway, valida dados de identidade com KYC Match e executa um fluxo simulado de carona compartilhada.
+Esse projeto é criado durante o curso de capacitação em Open Gateway, que pode ser conhecido nos links a seguir. O projeto em si é um aplicativo Android que utiliza as API do **Open Gateway** (CAMARA). Ele autentica o usuário pelo número de telefone com AWS Cognito e o fluxo de authorization code do Open Gateway, valida dados de identidade com KYC Match e executa um fluxo simulado de carona compartilhada. Para que ele funcione, é necessário o projeto de [backend](https://github.com/inatelcrr/curso_open_gateway_backend), que deve ser hospedado na AWS.
 
 · Desenvolvido pelo xGMobile - Centro de Competência EMBRAPII Inatel em Redes 5G e 6G.
 
 📖 Deseja conhecer mais sobre Open Gateway? Conheça nossos **cursos de capacitação online**:
 - [Capacitação em Open Gateway - Android](https://online.inatel.br/curso/capacitacao-em-open-gateway-android/)
 - [Capacitação em Open Gateway - iOS](https://online.inatel.br/curso/capacitacao-em-open-gateway-ios/)
+
+Conheça também o projeto para iOS, que se encontra no seguinte repositório:
+- [Aplicativo iOS](https://github.com/inatelcrr/curso_open_gateway_ios)
 
 · Tags: Open Gateway, Kotlin, Jetpack Compose, Hilt, Room + SQLCipher, Retrofit/OkHttp, AWS Cognito
 
